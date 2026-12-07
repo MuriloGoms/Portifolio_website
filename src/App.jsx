@@ -82,6 +82,11 @@ const projects = [
     desc: "Landing page para uma microempresa sobre saúde mental nas empresas.",
     tech: "HTML · CSS · JavaScript",
   },
+  {
+    title: "Portifólio",
+    desc: "Você está vendo ele agora.",
+    tech: "React · Tailwind",
+  }
 ];
 
 function Prompt({ cmd }) {
