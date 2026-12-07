@@ -12,67 +12,75 @@ const menu = [
 ];
 
 const stacks = [
-  "React",
-  "TypeScript",
-  "Next.js",
-  "Node.js",
-  "PostgreSQL",
-  "Tailwind CSS",
-  "Docker",
+  "Desenvolvimento de Software",
+  "C#", ".NET",
+  "Java", "Spring Boot",
+  "PHP", "Laravel",
+  "Python", "Django",
+  "JavaScript", "React / React Native", "Node.js",
+  "C++",
+  "Aws", "Azure",
+  "Docker", "Kubernets",
+  "API REST",
+  "ESP32", "Arduino",
+  "Documentação Técnica",
   "Git",
+  "Boas Práticas"
 ];
 
 const jobs = [
   {
-    period: "2024 — Atual",
-    role: "Desenvolvedor Full Stack",
-    company: "Tech Solutions",
-    desc: "Desenvolvimento de plataformas web com React e Node.js, liderando a migração para TypeScript.",
+    period: "Jul 2026 — Dez 2026",
+    role: "Desenvolvedor Backend",
+    company: "Accuracy API",
+    desc: "API REST responsável pela comunicação, processamento de dados e gerenciamento das funcionalidades da plataforma Accuracy.",
   },
   {
-    period: "2022 — 2024",
-    role: "Desenvolvedor Frontend",
-    company: "Agência Pixel",
-    desc: "Criação de sites e painéis responsivos para mais de 20 clientes.",
+    period: "Fev 2026 — Dez 2026",
+    role: "Desenvolvedor Fullstack",
+    company: "Accuracy App",
+    desc: "O Accuracy é uma plataforma de educação financeira e simulação de investimentos, desenvolvida como projeto de Trabalho de Conclusão de Curso (TCC) do curso técnico.",
   },
   {
-    period: "2021 — 2022",
-    role: "Estagiário de Desenvolvimento",
-    company: "StartUp Lab",
-    desc: "Manutenção de sistemas internos e criação de componentes reutilizáveis.",
+    period: "Ago 2026 — Atual",
+    role: "Desenvolvendor Fullstack",
+    company: "Tasklink",
+    desc: "Tasklink é uma plataforma onde o usuário pode publicar atividades do dia a dia que ele precise mas não queira fazer ou algum tipo de favor que pode ser realizado por outra pessoa por um preço justo, cada tarefa(task) tem os valores definidos previamente de acordo com a categoria da tarefa, ou o usuário pode criar uma missão que, nesse caso, o criador da missão define o valor que ele quer atribuir àquela atividade, caso o usuário que vai realizar aquela tarefa não ache o valor justo ele pode tentar entrar em acordo direto como o criador através do bate-papo do próprio site. Atualmente o projeto está offline pois está passando por uma refomulação para a prevenção de fraudes e garantir uma maior segurança pro usuário", 
   },
 ];
 
 const education = [
   {
-    year: "2020 — 2024",
-    title: "Bacharelado em Ciência da Computação",
-    place: "Universidade Federal",
+    year: "2025 — 2026",
+    title: "Curso Técnico de Desenvolvimento de Sistemas",
+    place: "Etec Lauro Gomes",
   },
-  { year: "2023", title: "Especialização em Desenvolvimento Web", place: "Rocketseat" },
-  { year: "2022", title: "AWS Cloud Practitioner", place: "Amazon Web Services" },
+  { year: "2025 — 2025", 
+    title: "Lógica de Programação", 
+    place: "Senai São Paulo" 
+  },
 ];
 
 const projects = [
   {
-    title: "Finança Fácil",
-    desc: "App de controle financeiro pessoal com gráficos e metas mensais.",
-    tech: "React · Node.js · PostgreSQL",
+    title: "Accuracy API",
+    desc: "API REST responsável pela comunicação, processamento de dados e gerenciamento das funcionalidades da plataforma Accuracy",
+    tech: "PHP · JWT · SQL · Composer · PHPUnit · Docker · Git",
   },
   {
-    title: "Agenda Pro",
-    desc: "Sistema de agendamento online para pequenos negócios.",
-    tech: "Next.js · Prisma · Stripe",
+    title: "Accuracy App",
+    desc: "O Accuracy é uma plataforma de educação financeira e simulação de investimentos, desenvolvida como projeto de Trabalho de Conclusão de Curso (TCC) do curso técnico.",
+    tech: "Android Studio · Java · Gson · Kotlin · Composer · Vico · Docker · Git",
   },
   {
-    title: "DevBlog",
-    desc: "Blog técnico com editor em markdown e busca instantânea.",
-    tech: "TypeScript · Tailwind",
+    title: "TaskLink",
+    desc: "Plataforma de tasks e interação social.",
+    tech: "React · Tailwind · Node.js · shadcn · Firebase · PostgreSQL",
   },
   {
-    title: "Task Flow",
-    desc: "Quadro de tarefas colaborativo atualizado em tempo real.",
-    tech: "React · WebSocket",
+    title: "Produtiva mente",
+    desc: "Landing page para uma microempresa sobre saúde mental nas empresas.",
+    tech: "HTML · CSS · JavaScript",
   },
 ];
 
@@ -179,7 +187,7 @@ export default function App() {
         <Section id="sobre" cmd="cat sobre.txt" title="Sobre Mim">
           <div className="space-y-4 leading-relaxed text-muted-foreground">
             <p>
-              Sou um adimirador da arte de tranformar ideias em algo real usando linhas de código. Gosto de transformar ideias soltas em projetos e aprender cada dia mais, criando sistemas seguros e confiáveis.
+              Sou um adimirador da tecnologia e da arte de tranformar ideias em algo real usando linhas de código. Gosto de transformar ideias soltas em projetos e aprender cada dia mais, criando sistemas seguros e confiáveis.
             </p>
             <p>
               Nos últimos anos venho me aprimorando, adquirindo conhecimento e desenvolvendo projetos, me desafiando cada vez mais e explorando meus limites 
@@ -239,21 +247,21 @@ export default function App() {
 
         <Section id="contato" cmd="./contato.sh" title="Contato">
           <p className="leading-relaxed text-muted-foreground">
-            Estou aberto a novos projetos e conversas sobre produto, tecnologia e design.
+            Estou aberto a novos projetos e conversas sobre produto e coisas sobre tecnologia.
           </p>
           <div className="mt-6 flex flex-wrap gap-3">
             <Button asChild className="h-auto rounded-none p-[10px]">
-              <a href="mailto:contato@murilogomes.dev">
-                contato@murilogomes.dev <ArrowUpRight />
+              <a href="mailto:murilogcordeiro08@gmail.com">
+                murilogcordeiro08@gmail.com <ArrowUpRight />
               </a>
             </Button>
             <Button asChild variant="outline" className="h-auto rounded-none p-[10px]">
-              <a href="https://github.com" target="_blank" rel="noreferrer">
+              <a href="https://github.com/MuriloGoms" target="_blank" rel="noreferrer">
                 github <ArrowUpRight />
               </a>
             </Button>
             <Button asChild variant="outline" className="h-auto rounded-none p-[10px]">
-              <a href="https://linkedin.com" target="_blank" rel="noreferrer">
+              <a href="https://www.linkedin.com/in/murilo-gomes-6412b5388/" target="_blank" rel="noreferrer">
                 linkedin <ArrowUpRight />
               </a>
             </Button>
